@@ -5,7 +5,7 @@
 # Curso 2019
  * Clases y temas: [[Clases2019]]
  * Material extra: 
-    * [Paginas del libro sobre Limpieza de gramáticas] (https://drive.google.com/drive/folders/1Nq9ZzHhmnIup9VJLmU_244qzb06wP0q2?usp=sharing)
+    * [Paginas del libro sobre Limpieza de gramáticas](https://drive.google.com/drive/folders/1Nq9ZzHhmnIup9VJLmU_244qzb06wP0q2?usp=sharing)
  * Slides:
     * [Clase 1 - Intro](https://docs.google.com/presentation/d/e/2PACX-1vTmR4p_mgHxL0yWGTGys8qGtCKXhZrewYPF3Wi5dBbt2K7v9-BTk87mDttt6ARsWEHZh0D996qkkivO/pub?start=false&loop=false&delayms=3000&slide=id.p)
     * [Clase 2 - Análisis léxico](https://docs.google.com/presentation/d/e/2PACX-1vSQ2IxbRyvhfF_CwYS9tSXVYH52AYHLvTWP6-h1GLOIhvTzf6Fq_VRg7yCMdyiJrP2e95uNMorNWMdx/pub?start=false&loop=false&delayms=3000)
