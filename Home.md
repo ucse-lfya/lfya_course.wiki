@@ -1,0 +1,9 @@
+# Lenguajes Formales y Autómatas - UCSE DAR
+
+ * **[Grupo de discusión](https://groups.google.com/group/lenguajes_formales_y_automatas_ucse_dar)** (para consultas, debates, etc.)
+
+# Curso 2019
+ * Clases y temas: [[Clases2019]]
+ * Slides:
+    * [Clase 1 - Intro](https://docs.google.com/presentation/d/e/2PACX-1vTmR4p_mgHxL0yWGTGys8qGtCKXhZrewYPF3Wi5dBbt2K7v9-BTk87mDttt6ARsWEHZh0D996qkkivO/pub?start=false&loop=false&delayms=3000&slide=id.p)
+    * [Clase 2 - Análisis léxico](https://docs.google.com/presentation/d/e/2PACX-1vSQ2IxbRyvhfF_CwYS9tSXVYH52AYHLvTWP6-h1GLOIhvTzf6Fq_VRg7yCMdyiJrP2e95uNMorNWMdx/pub?start=false&loop=false&delayms=3000)
