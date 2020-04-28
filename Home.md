@@ -15,11 +15,11 @@
  * Material extra: 
     * [Paginas del libro sobre Limpieza de gramáticas](https://drive.google.com/drive/folders/1Nq9ZzHhmnIup9VJLmU_244qzb06wP0q2?usp=sharing)
  * Slides:
-    * [1 - Intro](https://drive.google.com/file/d/1og3-n6dIei99H96CuCZ3FeOwGJ2sjo2C/view?usp=sharing)
+    * [1 - Intro](https://docs.google.com/presentation/d/1YWifO18TYTzbcGIE7nDyPxjYjxX0_J2iVEw7i3eBVF8/edit?usp=sharing)
     * [2 - Análisis léxico](https://docs.google.com/presentation/d/1ss7pGHyzOcfaRTUqoox8xFMuvITiMYISHPpo_UbLTgw/edit?usp=sharing)
-    * [3 - Autómatas de pila](https://docs.google.com/presentation/d/e/2PACX-1vQ5NdjVolp_vxAS3bJHmhLDe7wMA47oT5rhNkpYiPY-2qIOn4g7ZPLvx0xRdWjdJCFOIfeH7UaW-afN/pub?start=false&loop=false&delayms=3000)
-    * [4 - Parsers descendentes](https://docs.google.com/presentation/d/e/2PACX-1vTxgth1neTnF1x-TS4-OeoHgsF8blxRmlpL1QoGwQ8R1M5bJz1QaHEJFzxLW_Tnq9moKFhbGnOVzJdJ/pub?start=false&loop=false&delayms=3000)
-    * [5 - Parsers ascendentes](https://docs.google.com/presentation/d/e/2PACX-1vQ1oR8I1yeqG77tyLz8vpkryVBa0oZ83URKaHePPP547-Cuu_OLUdASj3P5J-isn5HHLeoLilHgu6-A/pub?start=false&loop=false&delayms=3000)
+    * [3 - Autómatas de pila](https://docs.google.com/presentation/d/1E6LVI46IC2LxAxMVArgNYRUvLuz2NnPhiM4JBIPumaQ/edit?usp=sharing)
+    * [4 - Parsers descendentes](https://docs.google.com/presentation/d/1BnUyy4YfIkygVDKxvDdBeNG7wWWwIvCT_JLMTPOhHJU/edit?usp=sharing)
+    * [5 - Parsers ascendentes](https://docs.google.com/presentation/d/1YQtAxPMQMwhIWiZNDtwy6UMEN7gVt7sCZJb0IFSECSI/edit?usp=sharing)
 
  * Prácticas:
     * [Gramáticas](https://drive.google.com/open?id=1awPL8gIceTg0midngGgTT1vvNiryp-dX)
