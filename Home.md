@@ -22,9 +22,9 @@
     * [5 - Parsers ascendentes](https://docs.google.com/presentation/d/1YQtAxPMQMwhIWiZNDtwy6UMEN7gVt7sCZJb0IFSECSI/edit?usp=sharing)
 
  * Prácticas:
-    * [Gramáticas](https://drive.google.com/open?id=1awPL8gIceTg0midngGgTT1vvNiryp-dX)
-    * [Expresiones regulares](https://drive.google.com/open?id=1QmmH943egbsyaep8f3NTi63rhVxZtJNb)
-    * [Autómatas](https://drive.google.com/open?id=1sb1G4_R8bNg4LJK8D7sF2kWy08JXRUOB)
-    * [Parsing descendente](https://drive.google.com/open?id=16JlvYJkHLCRjfUan72BOYSmzZbTbaXsP)
-    * [Parsing ascendente](https://drive.google.com/open?id=1q1zOlfTZTEZKxBMbys5ZPFw0rpgKOsoV)
+    * [Gramáticas](https://docs.google.com/document/d/1XTEzP0HL8TnabdSTkjxrdePwML3E5Jsj9hSdy-DD1j8/edit?usp=sharing)
+    * [Expresiones regulares](https://docs.google.com/document/d/16NJaub-NQ2lg12u_wpTHRXU-jgHRklXqRObEjTp9kQM/edit?usp=sharing)
+    * [Autómatas](https://docs.google.com/document/d/1HKxJuUBzQ0dOFA28ep0BJF7vkBcpVzj0AwoMyieysNs/edit?usp=sharing)
+    * [Parsing descendente](https://docs.google.com/document/d/1T275WBL0uG_ElgMSy3JCuXg3frwjnD22rEOAb6Pv1Bs/edit?usp=sharing)
+    * [Parsing ascendente](https://docs.google.com/document/d/1mi8wMt1s6UmtIyVzoiD6sgmMKdQ0_Ni3nOU_NdPUc0M/edit?usp=sharing)
 
