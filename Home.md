@@ -17,7 +17,7 @@
  * Slides:
     * [1 - Intro](https://docs.google.com/presentation/d/1YWifO18TYTzbcGIE7nDyPxjYjxX0_J2iVEw7i3eBVF8/edit?usp=sharing)
     * [2 - Análisis léxico](https://docs.google.com/presentation/d/1ss7pGHyzOcfaRTUqoox8xFMuvITiMYISHPpo_UbLTgw/edit?usp=sharing)
-    * [3 - Autómatas de pila](https://docs.google.com/presentation/d/1E6LVI46IC2LxAxMVArgNYRUvLuz2NnPhiM4JBIPumaQ/edit?usp=sharing)
+    * [3 - Autómatas de pila](https://docs.google.com/presentation/d/1Xs7juG6LqLiDz6oUq3S-eLsqSnHt8tZUwpPKUR1kdN4/edit?usp=sharing)
     * [4 - Parsers descendentes](https://docs.google.com/presentation/d/1BnUyy4YfIkygVDKxvDdBeNG7wWWwIvCT_JLMTPOhHJU/edit?usp=sharing)
     * [5 - Parsers ascendentes](https://docs.google.com/presentation/d/1YQtAxPMQMwhIWiZNDtwy6UMEN7gVt7sCZJb0IFSECSI/edit?usp=sharing)
 
