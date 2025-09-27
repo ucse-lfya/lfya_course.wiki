@@ -2,6 +2,11 @@
 
  * **[Grupo de discusión](https://groups.google.com/group/lenguajes_formales_y_automatas_ucse_dar)** (para consultas, debates, etc.)
 
+# Videos de clases
+
+- Parsing ascendente: [intro y SLR](https://youtu.be/tV2KS7jBdt8)
+- Parsing ascendente: [detalles algoritmo](https://youtu.be/18jl3mLJCRo)
+
 # Recursos del año
 
 ### Curso 2020
