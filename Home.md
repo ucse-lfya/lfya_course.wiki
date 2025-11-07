@@ -2,6 +2,9 @@
 
  * **[Grupo de discusión](https://groups.google.com/group/lenguajes_formales_y_automatas_ucse_dar)** (para consultas, debates, etc.)
 
+# Examen libre
+Es requisito para poder rendir libre esta materia haberla regularizado al menos una vez.
+
 # Videos de clases
 
 - Parsing ascendente: [intro y SLR](https://youtu.be/tV2KS7jBdt8)
