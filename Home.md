@@ -7,6 +7,10 @@ Es requisito para poder rendir libre esta materia haberla regularizado al menos 
 
 # Videos de clases
 
+- Autómatas finitos: [Parte 1](https://youtu.be/TTKspxG59bc)
+- Autómatas finitos: [Parte 2](https://youtu.be/WnPu2w1MbZY)
+- Autómatas finitos: [Parte 3](https://youtu.be/Mty5tZDIDtc)
+- Autómatas finitos: [Parte 4](https://youtu.be/3F1bC1z3dx0)
 - Parsing ascendente: [intro y SLR](https://youtu.be/tV2KS7jBdt8)
 - Parsing ascendente: [detalles algoritmo](https://youtu.be/18jl3mLJCRo)
 
